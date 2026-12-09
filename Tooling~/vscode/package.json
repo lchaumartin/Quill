@@ -2,7 +2,7 @@
   "name": "quill",
   "displayName": "Quill for Unity",
   "description": "Language support for Quill (.quill) UI documents: highlighting, diagnostics, completion, hover docs, go to definition and outline — elements, theme controls, ids and the Theme palette.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "leochaumartin",
   "license": "MIT",
   "author": { "name": "Leo CHAUMARTIN" },

@@ -7,6 +7,8 @@ All notable changes to **Quill** are documented here. This project adheres to
 
 ## [Unreleased]
 
+## [0.2.0] — 2026-12-09
+
 ### Changed
 - **Rectangle rendering is now one SDF quad per rectangle** instead of a full-screen pass in which every
   pixel evaluated every rectangle. Still one draw call and the same float data texture (WebGL 2 / GLES3

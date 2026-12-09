@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
   <Metadata>
-    <Identity Id="Quill.VisualStudio.leochaumartin" Version="0.1.0" Language="en-US" Publisher="Leo CHAUMARTIN" />
+    <Identity Id="Quill.VisualStudio.leochaumartin" Version="0.2.0" Language="en-US" Publisher="Leo CHAUMARTIN" />
     <DisplayName>Quill for Unity</DisplayName>
     <Description xml:space="preserve">Language support for Quill (.quill) UI documents: highlighting, diagnostics, completion, hover docs, go to definition and outline.</Description>
     <License>LICENSE.md</License>

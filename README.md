@@ -16,7 +16,15 @@ plus lightweight textured layers.
 
 ## Quick start
 
-1. Add Quill to your project (it runs on URP or the Built-in pipeline).
+1. Add Quill to your project (it runs on URP or the Built-in pipeline). In **Window ▸ Package
+   Manager**, choose **+ ▸ Install package from git URL…** and enter
+   `https://github.com/lchaumartin/Quill.git#v0.2.0`, or add this line to the `dependencies` of
+   `Packages/manifest.json`:
+   ```json
+   "com.leochaumartin.quill": "https://github.com/lchaumartin/Quill.git#v0.2.0"
+   ```
+   The `#v0.2.0` suffix pins a release; leave it out to follow `main`. Unity 6 or later; the Input
+   System package is installed with it.
 2. In a scene with a camera, use **GameObject ▸ Quill ▸ Quill Document** and press **Play**. With no
    document assigned it shows the **theme gallery** — every control of the chosen theme.
 3. Assign your own `.quill` document to **Quill Document ▸ Document**, and pick a **Theme** in the same

@@ -5,7 +5,7 @@ completion, hover, go to definition, outline, folding — and a thin client plug
 
 | Editor | How | Folder |
 |---|---|---|
-| **VS Code** | Install `dist/quill-0.1.0.vsix` (Extensions ▸ ⋯ ▸ Install from VSIX…) | `vscode/` |
+| **VS Code** | Install `dist/quill-0.2.0.vsix` (Extensions ▸ ⋯ ▸ Install from VSIX…) | `vscode/` |
 | **Rider** | TextMate bundle + the LSP4IJ plugin — see `rider/README.md` | `rider/` |
 | **Visual Studio 2022+** | Build the VSIX on Windows — see `visualstudio/README.md` | `visualstudio/` |
 
